@@ -1,0 +1,9 @@
+administrator
+admin
+guest
+svc_backup
+jdoe
+svc_sql
+it.admin
+helpdesk
+operator
